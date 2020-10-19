@@ -174,4 +174,4 @@ end
 
 ### Termux
 
-<img src="https://tboox.org/static/img/ltui/termux.jpeg" width="70%" />
+<img src="https://tboox.org/static/img/ltui/termux.jpeg" width="50%" />
