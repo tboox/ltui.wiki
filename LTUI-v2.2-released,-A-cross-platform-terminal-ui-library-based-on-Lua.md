@@ -49,9 +49,9 @@ demo:run()
 
 ### Installation and usage
 
-`` `console
+```console
 $ luarocks install ltui
-`` `
+```
 
 If you want to run the built-in test, you need to install [lua](https://www.lua.org/) or [luajit](http://luajit.org/) program to load and run the ltui source repository test program:
 
